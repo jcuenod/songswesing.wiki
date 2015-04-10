@@ -2,7 +2,7 @@ For now, all that this wiki will be is a feature Roadmap that I will try to keep
 
 # Major Goals
 
-1. CCLI Submission
+1. ~~CCLI Submission~~ (This is not possible for the moment from the CCLI side - which may be being a bit monolithic in not having an open API)
 1. Ability to see usage data not filtered by specific church
 
 
